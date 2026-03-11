@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Naachiyar's - Authentic Chettinad Flavours in the Heart of Bengaluru. Experience traditional spices and unforgettable meals.">
+    <title>Naachiyar's | Authentic Chettinad Restaurant in Bengaluru</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-leaf"></i></span>
+                Naachiyar's
+            </a>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#signature">Signature</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <a href="#reservation" class="btn btn-primary d-none-mobile">Reserve Table</a>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-bg">
+            <img src="images/hero_biryani.png" alt="Cinematic Chettinad Biryani">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="trust-signals">
+                    <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i> 4.2 Rating</span>
+                    <span class="customers">3,400+ Happy Customers</span>
+                </div>
+                <h1>Experience Authentic Chettinad Flavours in Bengaluru</h1>
+                <p class="hero-subtitle">Traditional spices, rich flavors, and unforgettable meals crafted with passion.</p>
+                <p class="hero-highlight">Loved for Chicken Roast Biryani & Seafood Specialties</p>
+                <div class="hero-actions">
+                    <a href="#reservation" class="btn btn-primary">Reserve a Table</a>
+                    <a href="#menu" class="btn btn-secondary">View Menu</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-text">
+                <h2 class="section-title">A Taste of Chettinad Tradition</h2>
+                <div class="about-content">
+                    <p>Welcome to Naachiyar's, where authentic South Indian cooking meets warm hospitality. Our culinary journey is rooted in traditional Chettinad recipes passed down through generations.</p>
+                    <p>Every dish is an experience of bold spices, family recipes, and the joy of sharing great food. Whether it's our famous Chicken Roast Biryani or our rich, aromatic curries, we ensure every bite transports you to the heart of Chettinad.</p>
+                    <a href="#menu" class="btn btn-primary mt-4">Discover Our Food</a>
+                </div>
+            </div>
+            <div class="about-image-grid">
+                <div class="about-img img-1">
+                    <img src="images/about_ambience.png" alt="Naachiyar's Ambience">
+                </div>
+                <div class="about-img img-2">
+                    <img src="images/dish_chicken_roast.png" alt="Chef preparing Chicken Roast">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features bg-alt">
+        <div class="container">
+            <h2 class="section-title">Why Choose Naachiyar's</h2>
+            <p class="section-subtitle">The elements that make every dining experience truly special</p>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-pepper-hot"></i></div>
+                    <h3>Authentic Chettinad Recipes</h3>
+                    <p>Traditional spices and cooking techniques.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+                    <h3>Top Rated Restaurant</h3>
+                    <p>Trusted by thousands of happy diners.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+                    <h3>Family Friendly</h3>
+                    <p>Comfortable ambience perfect for gatherings.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>Carefully selected ingredients for rich flavor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Highlights Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Menu Highlights</h2>
+            <p class="section-subtitle">Our most loved signature dishes bursting with authentic flavors</p>
+            
+            <div class="menu-grid">
+                <!-- Menu Item 1 -->
+                <div class="menu-card">
+                    <div class="menu-card-img">
+                        <img src="images/dish_chicken_roast.png" alt="Chicken Roast Biryani">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Chicken Roast Biryani</h3>
+                        <p>Our famous aromatic biryani with roasted Chettinad chicken and rich spices.</p>
+                    </div>
+                </div>
+                
+                <!-- Menu Item 2 -->
+                <div class="menu-card">
+                    <div class="menu-card-img">
+                        <img src="images/hero_biryani.png" alt="Mutton Roast Biryani">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Mutton Roast Biryani</h3>
+                        <p>Tender mutton pieces slow-cooked with Seeraga Samba rice and secret spices.</p>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="menu-card">
+                    <div class="menu-card-img">
+                        <img src="images/dish_crab_soup.png" alt="Crab Soup">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Nandu (Crab) Soup</h3>
+                        <p>A spicy and soothing traditional peppery crab soup, a true Chettinad delicacy.</p>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="menu-card">
+                    <div class="menu-card-img">
+                        <img src="images/a2319b39945ac737849967c0b3af9dbd_1429538844.jpg" alt="Naachiyar Special Boneless Chicken">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Naachiyar Special Boneless Chicken</h3>
+                        <p>Soft, succulent boneless chicken tossed in a fiery Chettinad pepper masala.</p>
+                    </div>
+                </div>
+
+                <!-- Menu Item 5 -->
+                <div class="menu-card">
+                    <div class="menu-card-img">
+                        <div class="placeholder-img"><i class="fa-solid fa-plate-wheat"></i></div>
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Mushroom 65</h3>
+                        <p>Crispy fried mushrooms infused with curry leaves and deep red spices.</p>
+                    </div>
+                </div>
+
+                <!-- Menu Item 6 -->
+                <div class="menu-card">
+                    <div class="menu-card-img">
+                        <img src="images/e66b58e46f9191393e825f3902ab8986_1428420277.jpg" alt="Traditional Veg Meals">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Traditional Veg Meals</h3>
+                        <p>An authentic spread of rice, curries, sambar, rasam, and poriyal on a banana leaf.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="center-action mt-5 text-center">
+                <a href="#" class="btn btn-outline-dark">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Dishes Showcase -->
+    <section id="signature" class="signature bg-alt">
+        <div class="container container-full">
+            <h2 class="section-title">Visual Symphony of Spices</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="images/hero_biryani.png" alt="Biryani Spread">
+                    <div class="gallery-overlay"><h4>Signature Biryani Bowls</h4></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/dish_crab_soup.png" alt="Seafood">
+                    <div class="gallery-overlay"><h4>Authentic Seafood Dishes</h4></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/dish_chicken_roast.png" alt="Chicken Masala">
+                    <div class="gallery-overlay"><h4>Rich Meat Preparations</h4></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/about_ambience.png" alt="Restaurant Interior">
+                    <div class="gallery-overlay"><h4>Warm Ambience</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <div class="reviews-header">
+                <h2 class="section-title">What Our Guests Say</h2>
+                <div class="overall-rating">
+                    <span class="rating-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span>
+                    <span class="rating-text">4.2 Rating from 3,499+ Reviews</span>
+                </div>
+            </div>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="review-text">"Best Chettinad food in Bengaluru! The Chicken Roast Biryani is absolutely amazing with perfectly balanced flavors."</p>
+                    <p class="review-author">- Karthik S.</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="review-text">"Crab soup and seafood dishes are fantastic. Highly recommended for any seafood lover! Staff is also very friendly."</p>
+                    <p class="review-author">- Priya M.</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+                    <p class="review-text">"We came here for a family lunch. The ambience is cozy and homestyle meals are satisfying. Portions are generous too."</p>
+                    <p class="review-author">- Rahul D.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation & Contact -->
+    <section id="reservation" class="reservation bg-alt">
+        <div class="container" id="contact">
+            <div class="contact-grid">
+                <div class="reservation-box">
+                    <h2 class="section-title" style="text-align: left;">Reserve Your Table Today</h2>
+                    <p>Plan your family gathering or dinner night with us and experience authentic Chettinad dining.</p>
+                    
+                    <div class="reservation-actions">
+                        <button class="btn btn-primary btn-large" onclick="alert('Table reservation system will be integrated soon. Please call us at 080 4173 8588 to reserve a table.')" type="button">Reserve Table</button>
+                        <button class="btn btn-outline-dark btn-large" onclick="alert('Online ordering will be available soon. Please call us to place an order.')" type="button">Order Online</button>
+                    </div>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>36/2, Haudin Rd, Halasuru, Yellappa Chetty Layout, Sivanchetti Gardens, Bengaluru, Karnataka 560042</p>
+                            <a href="#" class="text-link mt-2">Get Directions</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>080 4173 8588</p>
+                            <a href="tel:08041738588" class="text-link mt-2">Call Now</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Open Daily<br>11:00 AM - 11:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Map Placeholder -->
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m3!1d3887.970281227092!2d77.6177573!3d12.9737526!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1684c17243c9%3A0xe744eebf8fa02ba3!2s36%2F2%2C%20Haudin%20Rd%2C%20Halasuru%2C%20Yellappa%20Chetty%20Layout%2C%20Sivanchetti%20Gardens%2C%20Bengaluru%2C%20Karnataka%20560042!5e0!3m2!1sen!2sin!4v1714562080000!5m2!1sen!2sin" width="100%" height="300" style="border:0; border-radius: var(--radius-lg); margin-top: 2rem;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-icon"><i class="fa-solid fa-leaf"></i></span>
+                        Naachiyar's
+                    </a>
+                    <p class="footer-tagline">Authentic Chettinad Dining Experience in Bengaluru</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/naachiyars/?hl=en" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Follow us on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.swiggy.com/city/bangalore/naachiyars-ulsoor-central-bangalore-rest41776" target="_blank" rel="noopener noreferrer" aria-label="Swiggy" title="Order on Swiggy"><i class="fa-solid fa-motorcycle"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#reservation">Reservations</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Biryani</a></li>
+                        <li><a href="#">Seafood</a></li>
+                        <li><a href="#">Veg Meals</a></li>
+                        <li><a href="#">Starters</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Naachiyar's. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
